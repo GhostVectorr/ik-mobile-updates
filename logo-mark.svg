@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- IK Mobile logo mark (Round 10.4): a bold smartphone you can see at
+       a glance - white handset, blue screen, IK on the screen, signal
+       arcs. Self-contained, offline, reads at favicon and hero size. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2472"/>
+      <stop offset=".52" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <clipPath id="tileClip"><rect x="4" y="4" width="504" height="504" rx="112"/></clipPath>
+    <clipPath id="screenClip"><rect x="174" y="88" width="164" height="314" rx="24"/></clipPath>
+  </defs>
+  <rect x="4" y="4" width="504" height="504" rx="112" fill="url(#tile)"/>
+  <g clip-path="url(#tileClip)">
+    <ellipse cx="150" cy="60" rx="300" ry="170" fill="#7dd3fc" opacity=".28"/>
+    <polygon points="60,512 330,0 430,0 160,512" fill="#ffffff" opacity=".10"/>
+    <polygon points="190,512 460,0 505,0 235,512" fill="#ffffff" opacity=".07"/>
+  </g>
+  <g fill="none" stroke="#5eead4" stroke-width="15" stroke-linecap="round">
+    <path d="M372 118a64 64 0 0 1 46 46"/>
+    <path d="M372 78a104 104 0 0 1 86 86" opacity=".55"/>
+  </g>
+  <circle cx="372" cy="164" r="13" fill="#5eead4"/>
+  <rect x="352" y="196" width="12" height="74" rx="6" fill="#bfdbfe"/>
+  <rect x="352" y="284" width="12" height="46" rx="6" fill="#bfdbfe"/>
+  <rect x="156" y="58" width="200" height="396" rx="42" fill="url(#body)"/>
+  <rect x="156" y="58" width="200" height="396" rx="42" fill="none" stroke="#93c5fd" stroke-width="4"/>
+  <rect x="174" y="88" width="164" height="314" rx="24" fill="url(#screen)"/>
+  <g clip-path="url(#screenClip)">
+    <polygon points="174,402 300,88 338,88 338,240 238,402" fill="#ffffff" opacity=".13"/>
+  </g>
+  <rect x="222" y="100" width="68" height="17" rx="8.5" fill="#020617"/>
+  <circle cx="276" cy="108.5" r="4.5" fill="#38bdf8"/>
+  <text x="256" y="252" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="104" font-weight="800" fill="#ffffff" letter-spacing="1">IK</text>
+  <g fill="#5eead4">
+    <rect x="204" y="292" width="17" height="34" rx="5"/>
+    <rect x="232" y="276" width="17" height="50" rx="5" opacity=".85"/>
+    <rect x="260" y="284" width="17" height="42" rx="5" opacity=".7"/>
+    <rect x="288" y="262" width="17" height="64" rx="5"/>
+  </g>
+  <rect x="198" y="330" width="116" height="7" rx="3.5" fill="#ffffff" opacity=".45"/>
+  <rect x="222" y="420" width="68" height="11" rx="5.5" fill="#2563eb"/>
+</svg>
