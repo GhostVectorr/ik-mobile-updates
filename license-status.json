@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "global_active": true,
+  "licenses": {},
+  "_how": "Kisi client ko band karna ho to licenses mein uski License ID (ya Install ID) is tarah add karo: \"LICENSE-ID\": {\"active\": false, \"message\": \"...\"}. Dobara chalu karna ho to active true kar do ya entry hata do. Jo ID yahan nahi hai wo chalu rehti hai."
+}
